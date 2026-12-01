@@ -10,7 +10,7 @@ navorder: 1
 title: Help and Support
 permalink: /apps/diffdaffer/
 ---
-<p class="definition"><dfn>diff·daf·fer</dfn> <span class="pron">/ˈdɪfˌdæfə/</span> <i>noun</i><br>A Mac app that shows what changed between two long texts, files or API responses, and lets you easily share the result with your friends and colleagues.</p>
+<p class="definition"><dfn>diff·daf·fer</dfn> <span class="pron">/ˈdɪfˌdæfə/</span> <i>noun</i><br>A Mac app that shows what changed between two long texts, files, folders or API responses, and lets you easily share the result with your friends and colleagues.</p>
 
 DiffDaffer is diff with a GUI and opinions. It was built for one job programmers do far too often: staring at two long API responses and asking "what actually changed?" Turn on Compare as JSON and key order and whitespace stop being noise. What's left is every real change, by path:
 
@@ -24,13 +24,15 @@ DiffDaffer is diff with a GUI and opinions. It was built for one job programmers
 
 Found a bug, or a diff that looks wrong? Email me at [christiancable@gmail.com](mailto:christiancable@gmail.com?subject=DiffDaffer). Steps to reproduce get you bonus points; two small files that show it get you my eternal gratitude. DiffDaffer is a one-person project, so a reply may take a day or two. **Help › DiffDaffer Help** in the app documents every command, and each one has a keyboard shortcut.
 
-### How do I get files in?
+### How do I compare files or folders?
 
 However you like:
 
-- **Pick them:** File › Open Original… (⌘O) and Open Changed… (⌥⌘O), or the Open File… button above each side.
-- **Drag and drop:** onto either side, or onto the Dock icon.
-- **Open them from Finder:** select two files, Control-click, and choose Services › Compare in DiffDaffer.
+- **Pick them:** File › Open Original… (⌘O) and Open Changed… (⌥⌘O), or the Open File… button above each side. For folders, File › Compare Folders… (⇧⌘O).
+- **Drag and drop:** two files or two folders onto the window, or onto the Dock icon.
+- **Open them from Finder:** select two files or two folders, Control-click, and choose Services › Compare in DiffDaffer.
+
+Comparing folders lists every file that changed, was added or was removed. Double-click one to see its diff.
 
 ### Where does History live?
 
