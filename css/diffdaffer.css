@@ -1,0 +1,112 @@
+/*
+  DiffDaffer's pages (apps/diffdaffer/), over app.css: the look of the app rather than
+  Fortune Cookie's card. A Mac window on a plain desk, set in the system font, with the
+  app's own red and green for what was removed and added (DiffPalette.swift) and the
+  system accent for links. Dark in Dark Mode, like the app.
+*/
+body.app-diffdaffer {
+  --desk: #E9E9EC;
+  --paper: #FFFFFF;
+  --ink: #1D1D1F;
+  --ink-soft: #6E6E73;
+  --rule: rgba(29, 29, 31, 0.12);
+  --accent: #0068DA;
+  --removed-line: #FDECEC;
+  --removed-ink: #B3261E;
+  --added-line: #E6F5EA;
+  --added-ink: #146C3A;
+  --code-bg: #F5F5F7;
+  --press: none;
+  --grain: none;
+  --card-shadow: 0 0 0 0.5px rgba(0, 0, 0, 0.12), 0 10px 30px rgba(0, 0, 0, 0.10);
+  --serif: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  background: var(--desk);
+}
+
+@media (prefers-color-scheme: dark) {
+  body.app-diffdaffer {
+    --desk: #161618;
+    --paper: #1F1F22;
+    --ink: #F2F2F7;
+    --ink-soft: #A1A1A6;
+    --rule: rgba(242, 242, 247, 0.14);
+    --accent: #4DA3FF;
+    --removed-line: #3A1E22;
+    --removed-ink: #FF8E86;
+    --added-line: #16311F;
+    --added-ink: #6FD898;
+    --code-bg: #2A2A2E;
+    --card-shadow: 0 0 0 0.5px rgba(255, 255, 255, 0.10), 0 10px 30px rgba(0, 0, 0, 0.45);
+  }
+}
+
+html:has(body.app-diffdaffer) { background: var(--desk); }
+
+.app-diffdaffer .card {
+  max-width: 42rem;
+  border-radius: 14px;
+  padding: 3rem 3.25rem 2.25rem;
+}
+
+.app-diffdaffer .app-icon { width: 112px; height: 112px; }
+
+.app-diffdaffer .app-name {
+  font-size: 1.375rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  text-transform: none;
+}
+
+.app-diffdaffer .app-nav { font-style: normal; }
+.app-diffdaffer .app-nav a.current { color: var(--accent); text-decoration: none; font-weight: 600; }
+
+.app-diffdaffer h1 { font-size: 1.75rem; font-weight: 700; }
+
+.app-diffdaffer h2 {
+  margin-top: 2.25rem;
+  font-size: 1.1875rem;
+  font-weight: 700;
+  letter-spacing: -0.005em;
+  text-transform: none;
+}
+
+.app-diffdaffer h3 { font-style: normal; font-size: 1rem; }
+
+.app-diffdaffer a { color: var(--accent); text-decoration: none; }
+.app-diffdaffer a:hover { text-decoration: underline; }
+.app-diffdaffer .card-foot a { color: var(--ink-soft); }
+
+.app-diffdaffer code {
+  padding: 0.1em 0.35em;
+  border-radius: 5px;
+  background: var(--code-bg);
+}
+
+/* A short diff, drawn the way the app draws one: a line removed, a line added. */
+.app-diffdaffer .diff {
+  margin: 0 0 1.25rem;
+  padding: 0;
+  white-space: normal;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  overflow: hidden;
+  font-family: var(--mono);
+  font-size: 0.8125rem;
+  line-height: 1.7;
+}
+/* A <pre>, so no Markdown processor rewrites it; each line is a span, laid out as a block. */
+.app-diffdaffer .diff span { display: block; padding: 0 0.9rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+.app-diffdaffer .diff .same { color: var(--ink-soft); }
+.app-diffdaffer .diff .removed { background: var(--removed-line); color: var(--removed-ink); }
+.app-diffdaffer .diff .added { background: var(--added-line); color: var(--added-ink); }
+.app-diffdaffer .diff .path {
+  padding: 0.35rem 0.9rem;
+  border-top: 1px solid var(--rule);
+  font-family: var(--serif);
+  font-size: 0.8125rem;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 36rem) {
+  .app-diffdaffer .card { padding: 2.25rem 1.5rem 1.75rem; }
+}
