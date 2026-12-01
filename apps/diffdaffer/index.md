@@ -24,13 +24,13 @@ DiffDaffer is diff with a GUI and opinions. It was built for one job programmers
 
 Found a bug, or a diff that looks wrong? Email me at [christiancable@gmail.com](mailto:christiancable@gmail.com?subject=DiffDaffer). Steps to reproduce get you bonus points; two small files that show it get you my eternal gratitude. DiffDaffer is a one-person project, so a reply may take a day or two. **Help › DiffDaffer Help** in the app documents every command, and each one has a keyboard shortcut.
 
-### Why does DiffDaffer ask where a file is?
+### How do I get files in?
 
-The App Sandbox: DiffDaffer can only open files and folders you've chosen. History keeps a security-scoped bookmark to each one, so it follows them when you move or rename them. If a file was deleted, sent to the Bin, or lives on a disk that isn't mounted, there's nothing to follow, so DiffDaffer asks: **Choose…** to point it at the file, or **Remove from History**.
+However you like:
 
-### How do I compare two files from Finder?
-
-Select both, Control-click, and choose **Services › Compare in DiffDaffer**. Dropping them on DiffDaffer's window or its Dock icon works too.
+- **Pick them:** File › Open Original… (⌘O) and Open Changed… (⌥⌘O), or the Open File… button above each side.
+- **Drag and drop:** onto either side, or onto the Dock icon.
+- **Open them from Finder:** select two files, Control-click, and choose Services › Compare in DiffDaffer.
 
 ### Where does History live?
 
