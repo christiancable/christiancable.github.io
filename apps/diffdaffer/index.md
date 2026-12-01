@@ -34,10 +34,6 @@ Select both, Control-click, and choose **Services › Compare in DiffDaffer**. Y
 
 On your Mac, inside DiffDaffer's own folder: `~/Library/Containers/com.christiancable.diffdaffer`. Turn it off in **Settings › General**.
 
-### Is there a command-line tool?
-
-Not in this version: it comes in a later one.
-
 ## Privacy
 
 DiffDaffer collects no data and never goes online. Read the [privacy policy](privacy/).
