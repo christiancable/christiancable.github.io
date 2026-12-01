@@ -34,7 +34,7 @@ However you like:
 
 ### Where does History live?
 
-On your Mac, in DiffDaffer's container: `~/Library/Containers/com.christiancable.diffdaffer`. It's a SwiftData store, and nothing syncs anywhere. Don't want it? **Settings › General** turns it off.
+On your Mac, and nowhere else. Don't want it? Turn it off in **Settings › General**.
 
 ## Privacy
 
