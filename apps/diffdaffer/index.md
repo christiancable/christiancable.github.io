@@ -29,7 +29,7 @@ Found a bug, or a diff that looks wrong? Email me at [christiancable@gmail.com](
 However you like:
 
 - **Pick them:** File › Open Original… (⌘O) and Open Changed… (⌥⌘O), or the Open File… button above each side. For folders, File › Compare Folders… (⇧⌘O).
-- **Drag and drop:** two files or two folders onto the window, or onto the Dock icon.
+- **Drag and drop:** a file onto each side, or a folder onto each side of the Folders page. Or drop two of either onto the Dock icon.
 - **Open them from Finder:** select two files or two folders, Control-click, and choose Services › Compare in DiffDaffer.
 
 Comparing folders lists every file that changed, was added or was removed. Double-click one to see its diff.
