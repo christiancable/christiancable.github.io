@@ -10,6 +10,8 @@ navorder: 1
 title: Help and Support
 permalink: /apps/diffdaffer/
 ---
+<p class="definition"><dfn>diff·daf·fer</dfn> <span class="pron">/ˈdɪfˌdæfə/</span> <i>noun</i><br>A Mac app that shows exactly what changed between two texts, two files or two folders, built for comparing long API responses and sharing the result.</p>
+
 DiffDaffer is diff with a GUI and opinions. It was built for one job programmers do far too often: staring at two long API responses and asking "what actually changed?" Turn on Compare as JSON and key order and whitespace stop being noise. What's left is every real change, by path:
 
 <pre class="diff" role="img" aria-label="An example: the price of order 8812 changed from 2.50 to 2.75"><span class="same">  &quot;id&quot;: 8812,</span>
