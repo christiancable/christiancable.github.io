@@ -122,3 +122,19 @@ html:has(body.app-diffdaffer) { background: var(--desk); }
 @media (max-width: 36rem) {
   .app-diffdaffer .card { padding: 2.25rem 1.5rem 1.75rem; }
 }
+
+/* The app's window: a screenshot, light or dark to match the reader. */
+.app-diffdaffer .screenshot { margin: 1.75rem 0 0.5rem; }
+.app-diffdaffer .screenshot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 0 0.5px rgba(0, 0, 0, 0.18), 0 8px 24px rgba(0, 0, 0, 0.16);
+}
+.app-diffdaffer .screenshot figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--ink-soft);
+  text-align: center;
+}

@@ -20,6 +20,8 @@ DiffDaffer is diff with a GUI and opinions. It was built for one job programmers
 <span class="same">  &quot;quantity&quot;: 3</span>
 <span class="path">$.orders[id=8812].price · 2.50 → 2.75</span></pre>
 
+<figure class="screenshot"><a href="/apps/diffdaffer/images/json-compare-light.png"><picture><source srcset="/apps/diffdaffer/images/json-compare-dark.png" media="(prefers-color-scheme: dark)"><img src="/apps/diffdaffer/images/json-compare-light.png" width="1600" height="1066" alt="DiffDaffer's window comparing two JSON responses as JSON: a price changed from 1.5 to 1.75 and a requestId changed, both listed by path on the right, and an array in a different order isn't counted as a change." loading="lazy"></picture></a><figcaption>Two API responses, compared as JSON. Two real changes, listed by path; the reordered array isn't one. Click for full size.</figcaption></figure>
+
 ## Help
 
 Found a bug, or a diff that looks wrong? Email me at [christiancable@gmail.com](mailto:christiancable@gmail.com?subject=DiffDaffer). Steps to reproduce get you bonus points; two small files that show it get you my eternal gratitude. DiffDaffer is a one-person project, so a reply may take a day or two. **Help › DiffDaffer Help** in the app documents every command, and each one has a keyboard shortcut.
